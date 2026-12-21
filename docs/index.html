@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BagBuddy — Your Luggage Balance Copilot</title>
+<meta name="description" content="Drag your items and pouches into your bags and see every bag's total weight, limits, and extras in real time.">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<style>
+  :root {
+    --bg: #0a0d14;
+    --surface: #121722;
+    --surface-2: #182030;
+    --border: rgba(148, 163, 184, 0.16);
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #f59e0b;
+    --accent-2: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; line-height: 1.6; }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); gap: 16px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; color: #fff; }
+  .brand img { width: 38px; height: 38px; border-radius: 9px; }
+  nav { display: flex; gap: 20px; font-size: 14px; flex-wrap: wrap; }
+  nav a { color: var(--muted); }
+  nav a:hover { color: #fff; text-decoration: none; }
+  .hero { padding: 64px 0 40px; text-align: center; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35); color: var(--accent-2); font-size: 12px; font-weight: 600; margin-bottom: 18px; }
+  h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; margin: 0 auto 18px; max-width: 780px; letter-spacing: -0.02em; }
+  .lead { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 auto 30px; }
+  .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--border); background: var(--surface); color: #fff; display: inline-flex; align-items: center; gap: 8px; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #1c1917; }
+  .btn:hover { filter: brightness(1.08); text-decoration: none; }
+  .shot { margin: 44px auto 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55); background: var(--surface); }
+  .shot img { width: 100%; display: block; }
+  section { padding: 56px 0; border-top: 1px solid var(--border); }
+  h2 { font-size: 28px; margin: 0 0 12px; letter-spacing: -0.015em; }
+  .sub { color: var(--muted); margin: 0 0 28px; max-width: 660px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+  .card h3 { margin: 0 0 8px; font-size: 17px; color: #fff; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  pre { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; overflow-x: auto; font-size: 13.5px; color: #cbd5e1; }
+  footer { padding: 36px 0 48px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="assets/icon.svg" alt="BagBuddy">
+      <span>BagBuddy</span>
+    </div>
+    <nav>
+      <a href="https://rakeshmalik91.github.io/">← All Apps</a>
+      <a href="#features">Features</a>
+      <a href="#quickstart">Quick Start</a>
+      <a href="https://bag-buddy-f0896.web.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+      <a href="https://github.com/rakeshmalik91/bagbuddy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="badge">React · TypeScript · Vite · CC0 1.0</div>
+      <h1>Balance Every Bag Before You Leave.</h1>
+      <p class="lead">Your luggage balance copilot. Drag your items and nested pouches into your bags and track every bag's total weight, extras, and airline limits.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://bag-buddy-f0896.web.app/" target="_blank" rel="noopener noreferrer">Open Live App ↗</a>
+        <a class="btn" href="https://bag-buddy.netlify.app/" target="_blank" rel="noopener noreferrer">Netlify Mirror ↗</a>
+        <a class="btn" href="https://github.com/rakeshmalik91/bagbuddy" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshot.png" alt="BagBuddy in dark mode">
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Features</h2>
+      <p class="sub">No analytics, no cookies—boards live in <code>localStorage</code> first with optional Firebase cloud sync.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Bags, Items &amp; Pouches</h3>
+          <p>Add any number of bags with empty weights and optional limits, plus nested pouches like packing cubes or toiletry bags.</p>
+        </div>
+        <div class="card">
+          <h3>Drag &amp; Drop Everywhere</h3>
+          <p>Move items between the tray, bags, and pouches with mouse, touch, or keyboard support, complete with undo and redo.</p>
+        </div>
+        <div class="card">
+          <h3>Weight Lookup</h3>
+          <p>Look up typical weights offline, query Open Food Facts for real product data, or optionally bring your own OpenRouter key.</p>
+        </div>
+        <div class="card">
+          <h3>Extras &amp; Accessories</h3>
+          <p>Track things that travel with bags and items—rain covers, laptop sleeves, chargers—so nothing is missed from the total.</p>
+        </div>
+        <div class="card">
+          <h3>Drift-Free Units</h3>
+          <p>Switch seamlessly between <code>kg</code> and <code>lb</code>; all weights are stored internally in kilograms so rounding never drifts.</p>
+        </div>
+        <div class="card">
+          <h3>Themes &amp; Cloud Backup</h3>
+          <p>Light and dark themes, 1–3 columns per bag, optional Firebase Storage sync, and a Python local backup tool (<code>utils/sync.py</code>).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>Quick Start</h2>
+      <p class="sub">Run the Vite dev server or verify type-check, lint, and production build.</p>
+      <pre><code>run.bat              # Installs deps if needed and starts dev server
+run_all_tests.bat    # Type check, lint, and production build</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <span>CC0 1.0 Universal · BagBuddy</span>
+    <span>By Rakesh Malik · Co-authored by Space Bunny Alpha &amp; Gemini 3.8 Flash</span>
+  </footer>
+</div>
+</body>
+</html>
